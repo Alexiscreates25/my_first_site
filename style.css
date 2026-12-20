@@ -1,0 +1,40 @@
+.intro {
+  padding: 10px;
+  text-align: center;
+  /* text-decoration: underline; */
+}
+
+.header {
+  font-size: large;
+  text-decoration: underline;
+  font-size: 55px;
+}
+
+.hobbie_list {
+  border: green 3.5px solid;
+  margin: auto;
+  line-height: 100px;
+  letter-spacing: 10px;
+  /* text-transform:  */
+  display:flex;
+ justify-content: center;
+ position: fixed;
+ 
+  
+}
+
+.bio_title {
+  font-size: 36px;
+  text-align: center;
+  margin-top: 100px;
+  position: relative;
+  bottom: 15px;
+ 
+}
+
+.bio_description {
+  text-align: center;
+  font-size: 24px;
+  position: absolute;
+  bottom: 10px;
+}
